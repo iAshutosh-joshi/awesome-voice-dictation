@@ -58,11 +58,12 @@ Voice dictation and speech-to-text technology lets you write faster, hands-free.
 
 ## Desktop Dictation Software
 
-- **[Dragon Professional](https://www.nuance.com/dragon.html)** — Industry-standard professional dictation software by Nuance with deep customization and command macros.
 - **[Apple Dictation](https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac)** — Built-in macOS dictation with on-device processing in macOS Ventura and later.
-- **[Windows Speech Recognition](https://support.microsoft.com/en-us/windows/use-voice-recognition-in-windows-83ff75bd-63eb-0b6c-18d4-6fae94050571)** — Built-in Windows STT with voice commands for navigation and dictation.
+- **[DictaFlow](https://dictaflow.io)** — Cross-platform AI dictation for Windows, Mac, and iPhone, plus Android via Telegram. Types into any app, supports technical vocabulary, and includes Citrix/RDP-friendly workflows.
+- **[Dragon Professional](https://www.nuance.com/dragon.html)** — Industry-standard professional dictation software by Nuance with deep customization and command macros.
 - **[Talon](https://talonvoice.com)** — Powerful hands-free coding and computer control using voice and eye tracking. Popular with accessibility users and developers.
 - **[VoiceIn](https://dictation.io/speech)** — Browser-based voice typing that works in any text field using Web Speech API.
+- **[Windows Speech Recognition](https://support.microsoft.com/en-us/windows/use-voice-recognition-in-windows-83ff75bd-63eb-0b6c-18d4-6fae94050571)** — Built-in Windows STT with voice commands for navigation and dictation.
 
 ---
 
